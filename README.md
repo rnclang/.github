@@ -8,7 +8,8 @@
 # Runcil on GitHub
 
 The [organization overview](https://github.com/rnclang) introduces Runcil with
-a small example you can run locally.
+a small example you can run locally. If you already use Ansible, try
+[the same playbook with both tools](profile/ansible.md).
 
 [Install the CLI](https://github.com/rnclang/runcil#install) · [Take the language tour](https://github.com/rnclang/rnclang#the-language-in-short) · [Browse examples](https://github.com/rnclang/runcil/tree/master/examples)
 
