@@ -31,11 +31,11 @@ Here’s the publishing step on a local machine. Runcil writes two pages,
 leaves them alone on the next run, then repairs one after a manual edit.
 
 <p align="center">
-  <a href="https://github.com/rnclang/rnclang/blob/63039412384ee357108ca1ca3ae262ba85912624/tools/demo/README.md"><img alt="Runcil previews two pages, writes them once, and builds a standalone program that repairs just the edited page." width="810" src="https://raw.githubusercontent.com/rnclang/rnclang/63039412384ee357108ca1ca3ae262ba85912624/.github/assets/site.gif"></a>
+  <a href="https://github.com/rnclang/rnclang/blob/3ed3d879e7713f508757f3bac4968f0c35bbb78e/tools/demo/README.md"><img alt="Runcil previews two pages, writes them once, and builds a standalone program that repairs just the edited page." width="810" src="https://raw.githubusercontent.com/rnclang/rnclang/3ed3d879e7713f508757f3bac4968f0c35bbb78e/.github/assets/site.gif"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rnclang/rnclang/blob/63039412384ee357108ca1ca3ae262ba85912624/tools/demo/README.md">Run the example or read the transcript</a>
+  <a href="https://github.com/rnclang/rnclang/blob/3ed3d879e7713f508757f3bac4968f0c35bbb78e/tools/demo/README.md">Run the example or read the transcript</a>
 </p>
 
 ### How the rollout works in Runcil
