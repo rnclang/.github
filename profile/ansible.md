@@ -63,7 +63,7 @@ release. Should the rollout reach `web03`?
 ## Publish the same two pages locally
 
 This exercise covers the file and handler behavior in the
-[recording](https://github.com/rnclang/rnclang/blob/63039412384ee357108ca1ca3ae262ba85912624/tools/demo/README.md).
+[recording](https://github.com/rnclang/rnclang/blob/3ed3d879e7713f508757f3bac4968f0c35bbb78e/tools/demo/README.md).
 Start in an empty directory on Linux or macOS with `ansible-playbook` or
 a [full Runcil installation](https://github.com/rnclang/runcil#install).
 Each version writes to its own folder. You can try either one independently.

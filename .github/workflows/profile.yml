@@ -22,8 +22,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          revision=63039412384ee357108ca1ca3ae262ba85912624
-          digest=20fe4403d3734e4a8d1ff70cebd64c2d05103cb36d12198e766d1bf890cd3e6d
+          revision=3ed3d879e7713f508757f3bac4968f0c35bbb78e
+          digest=43043380d0e036c83a3796a0b31c0572cbf66dc8b5ef0325487b8c1daec20baf
           asset=.github/assets/site.gif
           transcript=tools/demo/README.md
           grep -Fq "src=\"https://raw.githubusercontent.com/rnclang/rnclang/$revision/$asset\"" profile/README.md
