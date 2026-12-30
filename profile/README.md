@@ -20,6 +20,14 @@
   <a href="https://github.com/rnclang#why-runcil-if-i-already-use-ansible"><strong>Coming from Ansible?</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/rnclang/rnclang/blob/63039412384ee357108ca1ca3ae262ba85912624/tools/demo/README.md"><img alt="Runcil previews two pages, writes them once, and builds a standalone program that repairs just the edited page." width="810" src="https://raw.githubusercontent.com/rnclang/rnclang/63039412384ee357108ca1ca3ae262ba85912624/.github/assets/site.gif"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnclang/rnclang/blob/63039412384ee357108ca1ca3ae262ba85912624/tools/demo/README.md">Run the two-page example or read the transcript</a>
+</p>
+
 ### Hello, web01
 
 The gold node under Runi’s paw is `web01`. Let’s give it a welcome message.
