@@ -16,7 +16,7 @@
   <a href="https://github.com/rnclang/rnclang#the-language-in-short"><strong>Language tour</strong></a>&nbsp;·
   <a href="https://github.com/rnclang/runcil#install"><strong>Install</strong></a>&nbsp;·
   <a href="https://github.com/rnclang/runcil/tree/master/examples"><strong>Examples</strong></a>&nbsp;·
-  <a href="https://github.com/rnclang#why-runcil-if-i-already-use-ansible"><strong>Runcil and Ansible</strong></a>
+  <a href="https://github.com/rnclang/.github/blob/main/profile/ansible.md"><strong>Runcil and Ansible</strong></a>
 </p>
 
 <a name="hello-web01"></a>
