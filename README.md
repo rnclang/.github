@@ -7,14 +7,17 @@
 
 # Runcil on GitHub
 
-The [organization overview](https://github.com/rnclang) introduces Runcil with
-a small example you can run locally. If you already use Ansible, try
-[the same playbook with both tools](profile/ansible.md).
+The [organization overview](https://github.com/rnclang) follows a website
+deployment from a local example to a group of web servers.
+[Runcil and Ansible](profile/ansible.md) explains how each tool organizes
+the rollout and shows how to publish the same two pages locally.
 
 [Install the CLI](https://github.com/rnclang/runcil#install) · [Take the language tour](https://github.com/rnclang/rnclang#the-language-in-short) · [Browse examples](https://github.com/rnclang/runcil/tree/master/examples)
 
 ## Updating the overview
 
 Edit [profile/README.md](profile/README.md). GitHub displays that file on the
-organization page. Check the example in an empty directory and preview the
-banner in light and dark modes. Both images live in [profile/assets](profile/assets).
+organization page. Keep the recording and transcript on the same revision.
+Check the examples in [the comparison](profile/ansible.md) in an empty
+directory and preview the banner in light and dark modes. Both images live
+in [profile/assets](profile/assets).
