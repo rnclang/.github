@@ -108,10 +108,10 @@ Save this playbook as `site.yml`.
         msg: Website updated
 ```
 
-Run the playbook with Ansible.
+Run the playbook with Ansible. `playbook_dir` puts the output next to `site.yml`.
 
 ```sh
-ansible-playbook -i localhost, site.yml -e "site_root=$PWD/ansible-site"
+ansible-playbook -i localhost, site.yml -e 'site_root="{{ playbook_dir }}/ansible-site"'
 ```
 
 ### Runcil
